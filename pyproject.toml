@@ -1,0 +1,20 @@
+[project]
+name = "gauntry"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Oleg Komkov", email = "okomkov@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "starlette>=0.51.0",
+    "uvicorn>=0.40.0",
+]
+
+[project.scripts]
+gauntry = "gauntry:main"
+
+[build-system]
+requires = ["uv_build>=0.9.21,<0.10.0"]
+build-backend = "uv_build"
